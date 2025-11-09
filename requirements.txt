@@ -1,0 +1,12 @@
+# requirements.txt 최소화 버전
+streamlit
+numpy
+Pillow
+opencv-python
+ultralytics
+gdown
+
+
+
+
+
